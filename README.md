@@ -1,7 +1,7 @@
 # Project 41: Inclusive Bilingual Māori AI Tutor
 
 **Category:** EdTech
-**Part of:** AutoMatrixLab — 100+ AI and automation apps
+**Part of:** AutoMatrixLab
 
 ## Overview
 
@@ -9,13 +9,15 @@ A bilingual AI tutor designed specifically for Māori language education, create
 
 ## Tech Stack
 
-Local LLM, Māori TTS, NVIDIA 4090
+Local LLM, Māori TTS, NVIDIA RTX 4070 Super
 
 ## Demo
 
-🎬 **Watch the demo:** https://pub-8fffa989726b4801a4a9614a257247e5.r2.dev/videos/37.mp4
+[![Inclusive Bilingual Māori AI Tutor](https://pub-8fffa989726b4801a4a9614a257247e5.r2.dev/posters/project-41-inclusive-bilingual-m-ori-ai-tutor.jpg)](https://automatrixlab.com/projects/project-41-inclusive-bilingual-m-ori-ai-tutor/)
 
-🌐 **See it on the site:** https://automatrixlab.com/#applications
+🎬 **Watch the demo:** https://pub-8fffa989726b4801a4a9614a257247e5.r2.dev/videos/41.mp4
+
+🌐 **See it on the site:** https://automatrixlab.com/projects/project-41-inclusive-bilingual-m-ori-ai-tutor/
 
 ## Access Full Source Code & Live Demo
 
@@ -25,7 +27,7 @@ This repository shows the project overview, tech stack, and demo link. For full 
 
 ## About AutoMatrixLab
 
-AutoMatrixLab is a research, education, and industry platform with over 100 AI and automation applications built in-house on local NVIDIA infrastructure. Every app was designed and deployed in the open — by one senior lecturer and his students — with no institutional funding.
+AutoMatrixLab is a research, education, and industry platform of AI and automation applications built in-house on local NVIDIA infrastructure. Every app was designed and deployed in the open.
 
 🌐 Website: https://automatrixlab.com
 📧 Contact: adnan.balloch@outlook.com
